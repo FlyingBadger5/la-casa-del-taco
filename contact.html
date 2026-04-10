@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | La Casa del Taco</title>
+  <meta name="description" content="Visit La Casa del Taco in downtown Austin. Find our hours, location, phone number, and make a reservation.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌮</text></svg>">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>📍 742 Sabor Street, Downtown, Austin TX 78701</span>
+        <span>📞 <a href="tel:+15125551234">(512) 555-1234</a></span>
+      </div>
+      <div class="top-bar-right">
+        <span>Mon-Thu: 11am-10pm</span>
+        <span>Fri-Sat: 11am-12am</span>
+        <span>Sun: 10am-9pm</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pattern-divider"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌮</div>
+          <div class="logo-text">
+            <h1>La Casa del Taco</h1>
+            <span>Taqueria Autentica</span>
+          </div>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="catering.html">Catering</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="#reservations" class="nav-cta">Reserve a Table</a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you. Stop by, call us, or send a message — we're always happy to chat.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info Cards -->
+        <div class="contact-info-cards fade-in">
+          <div class="contact-card">
+            <div class="contact-card-icon">📍</div>
+            <div>
+              <h3>Visit Us</h3>
+              <p>742 Sabor Street<br>Downtown Austin, TX 78701</p>
+              <p style="margin-top: 8px; color: var(--color-primary); font-weight: 500;">Free parking in rear lot</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">📞</div>
+            <div>
+              <h3>Call Us</h3>
+              <p><a href="tel:+15125551234" style="color: var(--color-primary); font-weight: 500;">(512) 555-1234</a></p>
+              <p>For reservations, takeout orders, and general inquiries.</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">✉️</div>
+            <div>
+              <h3>Email Us</h3>
+              <p><a href="mailto:hola@lacasadeltaco.com" style="color: var(--color-primary); font-weight: 500;">hola@lacasadeltaco.com</a></p>
+              <p>We respond within 24 hours on business days.</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">🕐</div>
+            <div>
+              <h3>Hours</h3>
+              <p><strong>Monday - Thursday:</strong> 11:00 AM - 10:00 PM</p>
+              <p><strong>Friday - Saturday:</strong> 11:00 AM - 12:00 AM</p>
+              <p><strong>Sunday:</strong> 10:00 AM - 9:00 PM</p>
+              <p style="margin-top: 8px;"><strong>Happy Hour:</strong> 3:00 PM - 6:00 PM (Mon-Fri)</p>
+              <p><strong>Sunday Brunch:</strong> 10:00 AM - 2:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon">📱</div>
+            <div>
+              <h3>Follow Us</h3>
+              <p>
+                <a href="#" style="color: var(--color-primary); font-weight: 500; margin-right: 16px;">Instagram</a>
+                <a href="#" style="color: var(--color-primary); font-weight: 500; margin-right: 16px;">Facebook</a>
+                <a href="#" style="color: var(--color-primary); font-weight: 500; margin-right: 16px;">TikTok</a>
+                <a href="#" style="color: var(--color-primary); font-weight: 500;">X (Twitter)</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form fade-in">
+          <h3>Send Us a Message</h3>
+          <form class="form-grid" onsubmit="event.preventDefault(); alert('Message sent! We\'ll get back to you soon.');">
+            <div class="form-group">
+              <label for="contact-name">Full Name *</label>
+              <input type="text" id="contact-name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email *</label>
+              <input type="email" id="contact-email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">Phone</label>
+              <input type="tel" id="contact-phone" placeholder="(512) 555-0000">
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject *</label>
+              <select id="contact-subject" required>
+                <option value="">Select a topic</option>
+                <option>General Inquiry</option>
+                <option>Reservation</option>
+                <option>Catering Question</option>
+                <option>Feedback / Compliment</option>
+                <option>Job / Career Inquiry</option>
+                <option>Press / Media</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full-width">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" placeholder="How can we help you?" required></textarea>
+            </div>
+            <div class="form-group full-width" style="text-align: center;">
+              <button type="submit" class="btn btn-primary">Send Message →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="map-section">
+    <div class="container">
+      <div class="map-container fade-in">
+        <div class="map-placeholder">
+          <div class="icon">📍</div>
+          <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 8px;">Find Us in Downtown Austin</h3>
+          <p>742 Sabor Street, Austin, TX 78701</p>
+          <p style="margin-top: 4px;">Located in the heart of downtown, one block south of Congress Avenue</p>
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top: 20px;">Open in Google Maps →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservations Section -->
+  <section id="reservations" style="padding: 80px 0; background: var(--color-white);">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Book a Table</span>
+        <h2 class="section-title">Make a Reservation</h2>
+        <p class="section-subtitle">Reserve your table online or call us at (512) 555-1234. Walk-ins are always welcome, but reservations are recommended for parties of 6+.</p>
+      </div>
+      <div class="form-wrapper fade-in">
+        <form class="form-grid" onsubmit="event.preventDefault(); alert('Reservation confirmed! See you soon. You\'ll receive a confirmation email shortly.');">
+          <div class="form-group">
+            <label for="res-name">Name *</label>
+            <input type="text" id="res-name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="res-email">Email *</label>
+            <input type="email" id="res-email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="res-phone">Phone *</label>
+            <input type="tel" id="res-phone" placeholder="(512) 555-0000" required>
+          </div>
+          <div class="form-group">
+            <label for="res-guests">Party Size *</label>
+            <select id="res-guests" required>
+              <option value="">How many guests?</option>
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6 guests</option>
+              <option>7-8 guests</option>
+              <option>9-10 guests</option>
+              <option>11+ guests (call us)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-date">Date *</label>
+            <input type="date" id="res-date" required>
+          </div>
+          <div class="form-group">
+            <label for="res-time">Preferred Time *</label>
+            <select id="res-time" required>
+              <option value="">Select time</option>
+              <option>11:00 AM</option>
+              <option>11:30 AM</option>
+              <option>12:00 PM</option>
+              <option>12:30 PM</option>
+              <option>1:00 PM</option>
+              <option>1:30 PM</option>
+              <option>2:00 PM</option>
+              <option>5:00 PM</option>
+              <option>5:30 PM</option>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="res-notes">Special Requests</label>
+            <textarea id="res-notes" placeholder="Allergies, dietary needs, celebration, seating preference..."></textarea>
+          </div>
+          <div class="form-group full-width" style="text-align: center;">
+            <button type="submit" class="btn btn-primary">Confirm Reservation →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section style="padding: 80px 0;">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div style="max-width: 800px; margin: 48px auto 0;">
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Do you take walk-ins? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">Absolutely! Walk-ins are always welcome on a first-come, first-served basis. However, for parties of 6 or more, or on Friday/Saturday evenings, we recommend making a reservation to guarantee your table.</p>
+        </div>
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Do you have vegetarian / vegan options? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">Yes! We have a variety of vegetarian options including Hongos y Rajas tacos, Mushroom & Huitlacoche quesadillas, and our Veggie Power Bowl. Many items can be made vegan upon request — just ask your server.</p>
+        </div>
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Is there parking available? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">Yes, we have a free parking lot behind the restaurant (accessible from 2nd Street). There's also metered street parking on Sabor Street and a public garage one block east on Congress Avenue.</p>
+        </div>
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Do you offer takeout and delivery? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">Yes to both! Call us at (512) 555-1234 for takeout orders. We're also available on DoorDash, Uber Eats, and Grubhub for delivery within a 5-mile radius.</p>
+        </div>
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Can you accommodate allergies? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">We take allergies very seriously. Our menu marks gluten-free and vegan items. Please inform your server of any allergies and our kitchen will take special precautions. We can accommodate most dietary restrictions.</p>
+        </div>
+        <div class="faq-item fade-in" style="background: var(--color-white); padding: 24px 30px; border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow-sm);">
+          <h3 style="font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; cursor: pointer;" onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'none' ? 'block' : 'none'">
+            Do you have a private dining room? ▾
+          </h3>
+          <p style="color: var(--color-text-light); line-height: 1.7;">Yes! Our "Sala Rosa" private dining room seats up to 30 guests and is perfect for birthdays, business dinners, and intimate celebrations. Contact us to reserve — availability fills up fast on weekends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌮</div>
+            <div class="logo-text">
+              <h1>La Casa del Taco</h1>
+              <span>Taqueria Autentica</span>
+            </div>
+          </a>
+          <p>Bringing the authentic flavors of Mexico to Austin since 2005. Every dish is crafted with love, tradition, and the freshest ingredients.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="TikTok">tk</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#reservations">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Monday - Thursday</span><span>11am - 10pm</span></li>
+            <li><span>Friday - Saturday</span><span>11am - 12am</span></li>
+            <li><span>Sunday</span><span>10am - 9pm</span></li>
+            <li><span>Happy Hour</span><span>3pm - 6pm</span></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive deals, new menu alerts, and event invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 La Casa del Taco. All rights reserved.</span>
+        <span>Made with ❤️ and lots of salsa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

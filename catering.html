@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering | La Casa del Taco</title>
+  <meta name="description" content="La Casa del Taco catering for weddings, corporate events, and parties. Taco bars, buffets, and full-service options available.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌮</text></svg>">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>📍 742 Sabor Street, Downtown, Austin TX 78701</span>
+        <span>📞 <a href="tel:+15125551234">(512) 555-1234</a></span>
+      </div>
+      <div class="top-bar-right">
+        <span>Mon-Thu: 11am-10pm</span>
+        <span>Fri-Sat: 11am-12am</span>
+        <span>Sun: 10am-9pm</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pattern-divider"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌮</div>
+          <div class="logo-text">
+            <h1>La Casa del Taco</h1>
+            <span>Taqueria Autentica</span>
+          </div>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="about.html">About</a>
+          <a href="catering.html" class="active">Catering</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#reservations" class="nav-cta">Reserve a Table</a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Catering & Events</h1>
+      <p>Bring the fiesta to your next event. Authentic Mexican flavors for gatherings of all sizes.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Catering</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catering Intro -->
+  <section class="catering-intro">
+    <div class="container">
+      <div class="catering-intro-grid">
+        <div class="catering-image fade-in">
+          <img src="https://images.unsplash.com/photo-1613514785940-daed07799d9b?w=800&q=80" alt="Catering setup">
+        </div>
+        <div class="catering-content fade-in">
+          <span class="section-badge">Let Us Come to You</span>
+          <h2 class="section-title">Make Your Event Unforgettable</h2>
+          <p>Whether it's an intimate birthday dinner for 20 or a corporate celebration for 500, our catering team brings the full La Casa del Taco experience to your venue. Fresh ingredients, handmade tortillas, and our signature salsas — all prepared on-site for maximum flavor.</p>
+          <p>We've catered weddings at vineyards, office parties in downtown high-rises, backyard quinceañeras, and everything in between. No event is too big or too small.</p>
+          <ul class="catering-highlights">
+            <li>On-site taco bar with live tortilla making</li>
+            <li>Customizable menus for any dietary needs</li>
+            <li>Professional setup and cleanup included</li>
+            <li>Dedicated event coordinator assigned to you</li>
+            <li>Serving equipment and décor available</li>
+            <li>Complimentary tasting for events over 75 guests</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="packages-section">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Our Packages</span>
+        <h2 class="section-title">Choose Your Perfect Package</h2>
+        <p class="section-subtitle">All packages include handmade tortillas, house-made salsas, and professional service staff. Minimum 20 guests.</p>
+      </div>
+      <div class="packages-grid">
+        <!-- Taco Bar -->
+        <div class="package-card fade-in">
+          <div class="package-header">
+            <h3>Taco Bar</h3>
+            <p style="color: var(--color-text-light); font-size: 0.9rem;">Perfect for casual gatherings</p>
+            <div class="package-price">$18<span> / person</span></div>
+          </div>
+          <div class="package-body">
+            <ul>
+              <li>Choice of 3 proteins</li>
+              <li>Handmade corn & flour tortillas</li>
+              <li>Cilantro-lime rice & black beans</li>
+              <li>Fresh toppings bar (guac, pico, salsas)</li>
+              <li>Tortilla chips & house salsa</li>
+              <li>2-hour service window</li>
+              <li>Setup & cleanup included</li>
+            </ul>
+          </div>
+          <div class="package-footer">
+            <a href="#inquiry-form" class="btn btn-outline">Get a Quote</a>
+          </div>
+        </div>
+
+        <!-- Fiesta Package -->
+        <div class="package-card featured fade-in">
+          <div class="package-header">
+            <h3>La Fiesta</h3>
+            <p style="color: var(--color-text-light); font-size: 0.9rem;">Our most popular package</p>
+            <div class="package-price">$28<span> / person</span></div>
+          </div>
+          <div class="package-body">
+            <ul>
+              <li>Choice of 4 proteins</li>
+              <li>Live tortilla-making station</li>
+              <li>Rice, beans & elote (street corn)</li>
+              <li>Guacamole & chips appetizer</li>
+              <li>Nachos supreme station</li>
+              <li>Churros con chocolate dessert</li>
+              <li>Agua fresca station (3 flavors)</li>
+              <li>3-hour service window</li>
+              <li>Full setup, service & cleanup</li>
+            </ul>
+          </div>
+          <div class="package-footer">
+            <a href="#inquiry-form" class="btn btn-primary">Get a Quote</a>
+          </div>
+        </div>
+
+        <!-- Premium -->
+        <div class="package-card fade-in">
+          <div class="package-header">
+            <h3>Gran Celebracion</h3>
+            <p style="color: var(--color-text-light); font-size: 0.9rem;">The ultimate experience</p>
+            <div class="package-price">$42<span> / person</span></div>
+          </div>
+          <div class="package-body">
+            <ul>
+              <li>All 8 protein options</li>
+              <li>Live tortilla & guacamole stations</li>
+              <li>Full appetizer spread with ceviche</li>
+              <li>Queso fundido & elote bar</li>
+              <li>Dessert trio (churros, flan, tres leches)</li>
+              <li>Premium margarita bar (bartender incl.)</li>
+              <li>Agua fresca station (5 flavors)</li>
+              <li>4-hour service window</li>
+              <li>Dedicated event coordinator</li>
+              <li>Custom décor & themed setup</li>
+            </ul>
+          </div>
+          <div class="package-footer">
+            <a href="#inquiry-form" class="btn btn-outline">Get a Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Types -->
+  <section style="padding: 80px 0;">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Events We Love</span>
+        <h2 class="section-title">Perfect for Any Occasion</h2>
+      </div>
+      <div class="values-grid" style="margin-top: 48px;">
+        <div class="value-card fade-in">
+          <div class="value-icon">💒</div>
+          <h3>Weddings</h3>
+          <p>From rehearsal dinners to the main reception, make your special day deliciously memorable with a custom taco experience.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">🏢</div>
+          <h3>Corporate Events</h3>
+          <p>Team lunches, holiday parties, client appreciation events — keep your team fueled and impressed.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">🎉</div>
+          <h3>Private Parties</h3>
+          <p>Birthdays, graduations, quinceañeras, baby showers — we make every celebration a fiesta.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">🎪</div>
+          <h3>Festivals & Pop-ups</h3>
+          <p>Our mobile setup brings the full taqueria experience to outdoor events, markets, and community festivals.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">🏠</div>
+          <h3>Backyard BBQs</h3>
+          <p>Upgrade your next get-together with a professional taco bar. Your neighbors will be jealous.</p>
+        </div>
+        <div class="value-card fade-in">
+          <div class="value-icon">🎄</div>
+          <h3>Holiday Gatherings</h3>
+          <p>Thanksgiving, Christmas, Dia de los Muertos — we cater all holidays with special seasonal menus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" style="background: var(--color-white);">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Client Love</span>
+        <h2 class="section-title">What Our Catering Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"They catered our wedding for 200 guests and it was INCREDIBLE. The live tortilla station was the highlight of the night. Everyone is still talking about it months later."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <div class="testimonial-name">Amanda & Kyle</div>
+              <div class="testimonial-role">Wedding, March 2025</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"We use La Casa for all our quarterly team events now. The food is always fresh, the staff is professional, and the setup/cleanup is seamless. Worth every penny."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DT</div>
+            <div>
+              <div class="testimonial-name">David Thompson</div>
+              <div class="testimonial-role">Tech Company, Quarterly Events</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"My daughter's quinceañera was absolutely perfect thanks to La Casa. The Gran Celebracion package exceeded our expectations. Sofia made planning so easy!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MV</div>
+            <div>
+              <div class="testimonial-name">Maria Vasquez</div>
+              <div class="testimonial-role">Quinceañera, 120 guests</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry Form -->
+  <section class="catering-form-section" id="inquiry-form">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-badge">Get Started</span>
+        <h2 class="section-title">Request a Catering Quote</h2>
+        <p class="section-subtitle">Tell us about your event and we'll get back to you within 24 hours with a custom proposal.</p>
+      </div>
+      <div class="form-wrapper fade-in">
+        <form class="form-grid" onsubmit="event.preventDefault(); alert('Thank you! We\'ll be in touch within 24 hours.');">
+          <div class="form-group">
+            <label for="catering-name">Full Name *</label>
+            <input type="text" id="catering-name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="catering-email">Email Address *</label>
+            <input type="email" id="catering-email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="catering-phone">Phone Number *</label>
+            <input type="tel" id="catering-phone" placeholder="(512) 555-0000" required>
+          </div>
+          <div class="form-group">
+            <label for="catering-company">Company / Organization</label>
+            <input type="text" id="catering-company" placeholder="Optional">
+          </div>
+          <div class="form-group">
+            <label for="catering-event">Event Type *</label>
+            <select id="catering-event" required>
+              <option value="">Select event type</option>
+              <option>Wedding</option>
+              <option>Corporate Event</option>
+              <option>Birthday Party</option>
+              <option>Quinceañera</option>
+              <option>Graduation</option>
+              <option>Holiday Party</option>
+              <option>Festival / Pop-up</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="catering-date">Event Date *</label>
+            <input type="date" id="catering-date" required>
+          </div>
+          <div class="form-group">
+            <label for="catering-guests">Estimated Guests *</label>
+            <select id="catering-guests" required>
+              <option value="">Select guest count</option>
+              <option>20 - 50</option>
+              <option>50 - 100</option>
+              <option>100 - 200</option>
+              <option>200 - 300</option>
+              <option>300+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="catering-package">Preferred Package</label>
+            <select id="catering-package">
+              <option value="">Not sure yet</option>
+              <option>Taco Bar ($18/person)</option>
+              <option>La Fiesta ($28/person)</option>
+              <option>Gran Celebracion ($42/person)</option>
+              <option>Custom Package</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="catering-details">Tell Us More About Your Event</label>
+            <textarea id="catering-details" placeholder="Venue details, dietary requirements, special requests, theme ideas..."></textarea>
+          </div>
+          <div class="form-group full-width" style="text-align: center;">
+            <button type="submit" class="btn btn-primary">Submit Inquiry →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌮</div>
+            <div class="logo-text">
+              <h1>La Casa del Taco</h1>
+              <span>Taqueria Autentica</span>
+            </div>
+          </a>
+          <p>Bringing the authentic flavors of Mexico to Austin since 2005. Every dish is crafted with love, tradition, and the freshest ingredients.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="TikTok">tk</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html#reservations">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Monday - Thursday</span><span>11am - 10pm</span></li>
+            <li><span>Friday - Saturday</span><span>11am - 12am</span></li>
+            <li><span>Sunday</span><span>10am - 9pm</span></li>
+            <li><span>Happy Hour</span><span>3pm - 6pm</span></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive deals, new menu alerts, and event invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 La Casa del Taco. All rights reserved.</span>
+        <span>Made with ❤️ and lots of salsa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | La Casa del Taco</title>
+  <meta name="description" content="Explore our full menu of authentic Mexican tacos, burritos, quesadillas, bowls, sides and drinks at La Casa del Taco.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌮</text></svg>">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>📍 742 Sabor Street, Downtown, Austin TX 78701</span>
+        <span>📞 <a href="tel:+15125551234">(512) 555-1234</a></span>
+      </div>
+      <div class="top-bar-right">
+        <span>Mon-Thu: 11am-10pm</span>
+        <span>Fri-Sat: 11am-12am</span>
+        <span>Sun: 10am-9pm</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="pattern-divider"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">🌮</div>
+          <div class="logo-text">
+            <h1>La Casa del Taco</h1>
+            <span>Taqueria Autentica</span>
+          </div>
+        </a>
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="menu.html" class="active">Menu</a>
+          <a href="about.html">About</a>
+          <a href="catering.html">Catering</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#reservations" class="nav-cta">Reserve a Table</a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Menu</h1>
+      <p>From classic street tacos to loaded burritos — every dish is crafted with authentic flavors and fresh ingredients.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="separator">/</span>
+        <span>Menu</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Filters -->
+  <section>
+    <div class="container">
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="tacos">Tacos</button>
+        <button class="filter-btn" data-filter="burritos">Burritos & Bowls</button>
+        <button class="filter-btn" data-filter="quesadillas">Quesadillas</button>
+        <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+        <button class="filter-btn" data-filter="sides">Sides & Extras</button>
+        <button class="filter-btn" data-filter="drinks">Drinks</button>
+        <button class="filter-btn" data-filter="desserts">Desserts</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Content -->
+  <section class="menu-section">
+    <div class="container">
+
+      <!-- TACOS -->
+      <div class="menu-category fade-in" data-category="tacos">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🌮</span>
+          <h2>Tacos</h2>
+          <div class="line"></div>
+        </div>
+        <p style="color: var(--color-text-light); margin-bottom: 24px;">Served on handmade corn or flour tortillas. Comes with your choice of salsa. 3 per order.</p>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=200&q=80" alt="Birria Tacos">
+            </div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Birria Tacos</h3>
+                <span class="menu-item-price">$14.99</span>
+              </div>
+              <p>Slow-braised beef birria in crispy tortillas, melted Oaxaca cheese, served with rich consomé for dipping.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=200&q=80" alt="Tacos Al Pastor">
+            </div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Tacos Al Pastor</h3>
+                <span class="menu-item-price">$12.99</span>
+              </div>
+              <p>Marinated pork from the trompo, grilled pineapple, cilantro, onion, and our roasted salsa verde.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=200&q=80" alt="Carne Asada Tacos">
+            </div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Carne Asada</h3>
+                <span class="menu-item-price">$13.99</span>
+              </div>
+              <p>Grilled marinated skirt steak, fresh pico de gallo, guacamole, and a squeeze of lime.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=200&q=80" alt="Carnitas Tacos">
+            </div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Carnitas</h3>
+                <span class="menu-item-price">$12.49</span>
+              </div>
+              <p>Slow-braised pulled pork, crispy edges, topped with pickled red onion and salsa roja.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Pollo Asado</h3>
+                <span class="menu-item-price">$11.99</span>
+              </div>
+              <p>Citrus-marinated grilled chicken, cabbage slaw, avocado crema, and pickled jalapeños.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Barbacoa</h3>
+                <span class="menu-item-price">$13.49</span>
+              </div>
+              <p>12-hour slow-cooked beef cheeks, shredded and topped with cilantro, onion, and salsa verde.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+                <span class="tag-spicy">Spicy</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Fish Tacos (Baja Style)</h3>
+                <span class="menu-item-price">$14.49</span>
+              </div>
+              <p>Beer-battered cod, chipotle mayo, shredded cabbage, pico de gallo on flour tortillas.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Hongos y Rajas</h3>
+                <span class="menu-item-price">$10.99</span>
+              </div>
+              <p>Sautéed wild mushrooms, roasted poblano strips, Oaxaca cheese, and chipotle crema.</p>
+              <div class="menu-item-tags">
+                <span class="tag-vegan">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BURRITOS & BOWLS -->
+      <div class="menu-category fade-in" data-category="burritos">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🌯</span>
+          <h2>Burritos & Bowls</h2>
+          <div class="line"></div>
+        </div>
+        <p style="color: var(--color-text-light); margin-bottom: 24px;">Stuffed with cilantro-lime rice, black beans, and your protein of choice. Bowls served over rice.</p>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>California Burrito</h3>
+                <span class="menu-item-price">$14.99</span>
+              </div>
+              <p>Carne asada, french fries, guacamole, cheese, sour cream, and pico de gallo in a giant flour tortilla.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Burrito Al Pastor</h3>
+                <span class="menu-item-price">$13.99</span>
+              </div>
+              <p>Trompo pork, grilled pineapple, rice, beans, cheese, and salsa verde wrapped in a flour tortilla.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Veggie Power Bowl</h3>
+                <span class="menu-item-price">$12.99</span>
+              </div>
+              <p>Grilled veggies, black beans, cilantro-lime rice, guacamole, pico, corn salsa, and chipotle vinaigrette.</p>
+              <div class="menu-item-tags">
+                <span class="tag-vegan">Vegan</span>
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Burrito Bowl Barbacoa</h3>
+                <span class="menu-item-price">$14.49</span>
+              </div>
+              <p>Slow-cooked barbacoa over rice with black beans, cheese, lettuce, crema, and roasted salsa.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Smothered Burrito</h3>
+                <span class="menu-item-price">$15.99</span>
+              </div>
+              <p>Your choice of protein, smothered in our enchilada sauce, topped with melted cheese and crema. Served on a plate.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Chicken Mole Burrito</h3>
+                <span class="menu-item-price">$14.49</span>
+              </div>
+              <p>Shredded chicken in house-made mole poblano, rice, beans, and queso fresco.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUESADILLAS -->
+      <div class="menu-category fade-in" data-category="quesadillas">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🧀</span>
+          <h2>Quesadillas</h2>
+          <div class="line"></div>
+        </div>
+        <p style="color: var(--color-text-light); margin-bottom: 24px;">Pressed on our griddle with melted Oaxaca and Chihuahua cheese blend. Served with crema and salsa.</p>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Quesadilla de Birria</h3>
+                <span class="menu-item-price">$14.99</span>
+              </div>
+              <p>Birria beef, melted cheese, dipped and griddled. Served with consomé on the side.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Quesadilla Mixta</h3>
+                <span class="menu-item-price">$13.49</span>
+              </div>
+              <p>Carne asada and chicken with peppers, onions, and three-cheese blend.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Mushroom & Huitlacoche</h3>
+                <span class="menu-item-price">$12.99</span>
+              </div>
+              <p>Wild mushrooms, huitlacoche (corn truffle), epazote, and Oaxaca cheese.</p>
+              <div class="menu-item-tags">
+                <span class="tag-vegan">Vegetarian</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Shrimp Quesadilla</h3>
+                <span class="menu-item-price">$15.49</span>
+              </div>
+              <p>Garlic butter shrimp, roasted poblano, cheese, and chipotle aioli.</p>
+              <div class="menu-item-tags">
+                <span class="tag-spicy">Spicy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- APPETIZERS -->
+      <div class="menu-category fade-in" data-category="appetizers">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🫕</span>
+          <h2>Appetizers</h2>
+          <div class="line"></div>
+        </div>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-image">
+              <img src="https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=200&q=80" alt="Nachos">
+            </div>
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Nachos Supreme</h3>
+                <span class="menu-item-price">$15.99</span>
+              </div>
+              <p>Loaded tortilla chips with queso, your choice of protein, jalapeños, guacamole, and crema.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Guacamole & Chips</h3>
+                <span class="menu-item-price">$9.99</span>
+              </div>
+              <p>Made tableside with ripe avocados, lime, cilantro, jalapeño, and tomato. Served with warm tortilla chips.</p>
+              <div class="menu-item-tags">
+                <span class="tag-vegan">Vegan</span>
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Elote (Street Corn)</h3>
+                <span class="menu-item-price">$6.99</span>
+              </div>
+              <p>Grilled corn on the cob, mayo, cotija cheese, chili powder, and lime.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Queso Fundido</h3>
+                <span class="menu-item-price">$10.99</span>
+              </div>
+              <p>Melted Oaxaca cheese with chorizo, roasted peppers, served bubbling in a cast-iron skillet.</p>
+              <div class="menu-item-tags">
+                <span class="tag-spicy">Spicy</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Taquitos Dorados</h3>
+                <span class="menu-item-price">$10.49</span>
+              </div>
+              <p>Crispy rolled tacos (5pc) filled with chicken, topped with crema, lettuce, and cotija cheese.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Ceviche Tostada</h3>
+                <span class="menu-item-price">$12.99</span>
+              </div>
+              <p>Fresh shrimp and fish cured in lime, avocado, cucumber, red onion on a crispy tostada.</p>
+              <div class="menu-item-tags">
+                <span class="tag-gf">Gluten-Free</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDES & EXTRAS -->
+      <div class="menu-category fade-in" data-category="sides">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🥑</span>
+          <h2>Sides & Extras</h2>
+          <div class="line"></div>
+        </div>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Cilantro-Lime Rice</h3>
+                <span class="menu-item-price">$3.49</span>
+              </div>
+              <p>Fluffy white rice with fresh cilantro and lime zest.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Refried Black Beans</h3>
+                <span class="menu-item-price">$3.49</span>
+              </div>
+              <p>Creamy refried black beans topped with cotija cheese.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Extra Guacamole</h3>
+                <span class="menu-item-price">$2.99</span>
+              </div>
+              <p>A generous scoop of our fresh-made guacamole.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Salsa Flight</h3>
+                <span class="menu-item-price">$4.99</span>
+              </div>
+              <p>Sample all six of our house-made salsas with chips.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="menu-category fade-in" data-category="drinks">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🥤</span>
+          <h2>Drinks</h2>
+          <div class="line"></div>
+        </div>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Agua Fresca</h3>
+                <span class="menu-item-price">$4.49</span>
+              </div>
+              <p>Rotating daily flavors: Horchata, Jamaica (Hibiscus), Tamarindo, Mango.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Classic Margarita</h3>
+                <span class="menu-item-price">$11.99</span>
+              </div>
+              <p>Fresh lime juice, premium tequila, Cointreau, salted rim. On the rocks or frozen.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Michelada</h3>
+                <span class="menu-item-price">$9.99</span>
+              </div>
+              <p>Mexican beer, tomato juice, lime, hot sauce, Worcestershire, and Tajín rim.</p>
+              <div class="menu-item-tags">
+                <span class="tag-spicy">Spicy</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Mexican Hot Chocolate</h3>
+                <span class="menu-item-price">$5.49</span>
+              </div>
+              <p>Rich chocolate with cinnamon, vanilla, and a hint of cayenne. Abuela's recipe.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Paloma</h3>
+                <span class="menu-item-price">$10.99</span>
+              </div>
+              <p>Tequila, fresh grapefruit juice, lime, and sparkling water with a Tajín rim.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Mexican Coke / Jarritos</h3>
+                <span class="menu-item-price">$3.49</span>
+              </div>
+              <p>Imported glass bottle sodas. Jarritos available in Tamarind, Lime, Mango, and Guava.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="menu-category fade-in" data-category="desserts">
+        <div class="menu-category-header">
+          <span class="menu-category-icon">🍮</span>
+          <h2>Desserts</h2>
+          <div class="line"></div>
+        </div>
+        <div class="menu-items-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Churros con Chocolate</h3>
+                <span class="menu-item-price">$8.99</span>
+              </div>
+              <p>Crispy cinnamon-sugar churros (5pc) with warm Mexican chocolate dipping sauce.</p>
+              <div class="menu-item-tags">
+                <span class="tag-popular">Popular</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Tres Leches Cake</h3>
+                <span class="menu-item-price">$9.49</span>
+              </div>
+              <p>Moist sponge cake soaked in three milks, topped with whipped cream and strawberries.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Flan de Caramelo</h3>
+                <span class="menu-item-price">$7.99</span>
+              </div>
+              <p>Silky custard with a golden caramel sauce. Abuela Rosa's original recipe.</p>
+            </div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <div class="menu-item-header">
+                <h3>Sopapillas</h3>
+                <span class="menu-item-price">$6.99</span>
+              </div>
+              <p>Warm pillowy fried dough dusted with cinnamon sugar, drizzled with honey.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container fade-in">
+      <h2>Can't Decide? Visit Us!</h2>
+      <p>Our friendly staff will help you find the perfect dish. First-timers get a complimentary salsa flight!</p>
+      <a href="contact.html#reservations" class="btn btn-gold">Reserve Your Table →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">🌮</div>
+            <div class="logo-text">
+              <h1>La Casa del Taco</h1>
+              <span>Taqueria Autentica</span>
+            </div>
+          </a>
+          <p>Bringing the authentic flavors of Mexico to Austin since 2005. Every dish is crafted with love, tradition, and the freshest ingredients.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="Twitter">x</a>
+            <a href="#" aria-label="TikTok">tk</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="menu.html">Our Menu</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="catering.html">Catering</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html#reservations">Reservations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="footer-hours">
+            <li><span>Monday - Thursday</span><span>11am - 10pm</span></li>
+            <li><span>Friday - Saturday</span><span>11am - 12am</span></li>
+            <li><span>Sunday</span><span>10am - 9pm</span></li>
+            <li><span>Happy Hour</span><span>3pm - 6pm</span></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive deals, new menu alerts, and event invitations.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+            <input type="email" placeholder="Your email address" required>
+            <button type="submit">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 La Casa del Taco. All rights reserved.</span>
+        <span>Made with ❤️ and lots of salsa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
